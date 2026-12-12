@@ -14,7 +14,13 @@ Before opening a database, archive, or image collection:
 
 1. Search `Research_Log.md` for the person, place, and collection. If the same search was already run (including a logged negative result), do not repeat it unless the inputs have changed (new spelling, new date range, newly indexed collection).
 2. Check `Data_Inventory.md` and the person file's `sources` field. If a record is already transcribed, read the transcription instead of reopening the original image.
-3. Only then search, and only for what is missing.
+3. Check the image index (or wherever the vault records which images are read). Never reopen an image that has a transcription; after reading a new one, mark it read.
+4. Only then search, and only for what is missing.
+
+## Do Not Re-Pull Files Into Context
+
+- Never read a large vault file whole. `Research_Log.md` grows fast; `grep -n` it for the surname, place, or collection and read only the matching entries. The same applies to GEDCOMs and long compiled sources.
+- Do not re-read a file already read in the same session, and do not re-fetch a web page or database record already cited in the vault: use the citation and notes recorded there.
 
 ## Log Every Search
 
