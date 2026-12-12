@@ -3,7 +3,7 @@
 ## 2026-12-12
 
 ### Added
-- Reference guide `token-efficiency` covering one owner per research question, checking the vault before searching, short updates, and one-line notes for non-evidence items.
+- Reference guide `token-efficiency` covering one owner per research question, checking the vault before searching, short updates, one-line notes for non-evidence items, and session hygiene (short CLAUDE.md, full brief up front, handoff notes, right-sized models).
 
 ### Changed
 - CLAUDE.md style rules point to the token efficiency guide; README reference count updated.

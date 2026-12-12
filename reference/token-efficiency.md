@@ -36,3 +36,14 @@ Artwork, popular or county histories without citations, family legends, and gene
 - Work closest generations first; an unproven parent blocks everything above it.
 - Stop a line of inquiry when a record set is exhausted and logged, rather than rereading it with variations that add nothing.
 - Prefer the transcription over the image, the index over a page by page browse, and a targeted query over a broad one, when each gives the same answer.
+
+## Session Hygiene
+
+- Keep `CLAUDE.md` short. It loads in every session, so every extra line is paid for every time.
+- Put the whole brief in the first message: the person, the research question, the prompt, and its filled `Inputs To Replace`. Batch related questions into one message instead of a series of follow ups.
+- Point to vault files by path or wikilink instead of pasting them. Point to an existing transcription instead of attaching the image again.
+- Ask for targeted edits to vault files, not full rewrites, and do not ask for output to be regenerated or reformatted once it is logged.
+- Ask for results without preamble or recaps.
+- Clear or compact the session between research questions. Before compacting or ending, write a handoff entry in `Research_Log.md` (findings, decisions, next step) so the next session starts from the vault, not from a long chat.
+- Match the model and reasoning effort to the job: a smaller model for log entries, frontmatter fixes, and citation formatting; a larger one for conflicting evidence and proof arguments.
+- Disconnect tools and connectors the run does not need. Their definitions take up context in every session.
