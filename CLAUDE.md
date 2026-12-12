@@ -39,6 +39,7 @@ Each numbered prompt must include an `Inputs To Replace` section before `## Auto
 - No emojis.
 - Source-first: every claim should cite its source. Unsourced claims should be flagged.
 - Log negative results. "Searched X, found nothing" is valuable data.
+- Token efficiency: one owner per research question; check `Research_Log.md` and `Data_Inventory.md` before searching; keep updates to a few sentences; give non-evidence items one line. See `reference/token-efficiency.md`.
 - Use confidence tiers (Strong Signal / Moderate Signal / Speculative) for all claims.
 - Treat living-person data as private. Do not web-search living people during autonomous runs, and do not publish exact birth dates, addresses, phone numbers, or contact details for living or possibly living people.
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-12
+
+### Added
+- Reference guide `token-efficiency` covering one owner per research question, checking the vault before searching, short updates, and one-line notes for non-evidence items.
+
+### Changed
+- CLAUDE.md style rules point to the token efficiency guide; README reference count updated.
+
 ## 2026-06-18
 
 Image-only archive support.
