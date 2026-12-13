@@ -85,8 +85,26 @@ A genealogical claim should be elevated in confidence only when:
 
 | Evidence tier | Frontmatter value | Use when |
 |---|---|---|
-| Strong Signal | `strong_signal` | A primary source is decisive, or independent sources corroborate with no contradiction |
+| Strong Signal | `strong_signal` | An original source is decisive, or independent sources corroborate with no contradiction |
 | Moderate Signal | `moderate_signal` | Evidence is credible but incomplete, indirect, or mildly conflicting |
-| Speculative | `speculative` | Evidence is single-source, tertiary, inferred, or contradicted |
+| Speculative | `speculative` | Evidence is single-source, derivative/authored only, inferred, or contradicted |
 
 `profile_status` is separate from evidence quality. A well-sourced stub may have `evidence_tier: strong_signal` and `profile_status: stub` if only one fact is known.
+
+## Certainty Calibration (`certainty`)
+
+In addition to `evidence_tier`, person and hypothesis notes support explicit certainty levels calibrated to the Genealogical Proof Standard (GPS):
+
+| Certainty | Meaning | Reasoning note required |
+|---|---|---|
+| `proven` | Backed by convincing, correlated evidence across original records with all 5 GPS steps complete and conflicts resolved. | Yes (written proof statement or summary). |
+| `probable` | Strong evidence with minor gaps or unverified derivatives; no unresolved material contradiction. | Yes (`reason` field must explain gaps). |
+| `possible` | Working hypothesis or lead requiring further corroboration. | Yes (`reason` field must explain basis and decisive next record). |
+| `disproven` | Refuted by credible evidence. Retain in research logs and hypothesis files to prevent duplicate searches. | Yes (`reason` field must cite the refuting evidence). |
+
+### Crosswalk Between `evidence_tier` and `certainty`
+
+- `strong_signal` typically corresponds to `proven` (once all 5 GPS steps and conflict checks are written) or `probable`.
+- `moderate_signal` typically corresponds to `probable` or `possible`.
+- `speculative` corresponds to `possible` (or `disproven` once refuted by credible evidence).
+

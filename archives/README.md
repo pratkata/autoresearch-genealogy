@@ -40,8 +40,15 @@ Country and region-specific guides for accessing genealogical records. Each guid
 | [usa-vital-records.md](usa-vital-records.md) | USA (vital records) | State vital records offices, county clerks |
 | [usa-military.md](usa-military.md) | USA (military service) | NARA AAD, FamilySearch, NPS Soldiers and Sailors, Fold3 |
 | [african-american.md](african-american.md) | USA (African American) | Freedmen's Bureau, Freedman's Bank, Enslaved.org |
-| [canada.md](canada.md) | Canada | LAC, provincial archives, PRDH (Quebec) |
+| [canada.md](canada.md) | Canada | LAC, provincial archives, Canadiana, PRDH (Quebec) |
 | [mexico-latin-america.md](mexico-latin-america.md) | Mexico, Latin America | FamilySearch, Archivo General de la Nación |
+| [native-american.md](native-american.md) | Native American (U.S.) | NARA RG 75 / BIA, Dawes Rolls, Carlisle Indian School |
+
+### Asia
+
+| Guide | Countries/Regions | Key Databases |
+|---|---|---|
+| [india.md](india.md) | India | Abhilekh Patal (NAI), FIBIS, FamilySearch India, British Library EAP |
 
 ### Oceania
 
@@ -54,6 +61,7 @@ Country and region-specific guides for accessing genealogical records. Each guid
 | Guide | Focus | Key Databases |
 |---|---|---|
 | [jewish-genealogy.md](jewish-genealogy.md) | Jewish genealogy (all countries) | JewishGen, Yad Vashem, Arolsen Archives, Avotaynu |
+| [books-and-periodicals.md](books-and-periodicals.md) | Free books, journals, and periodical indexes | FamilySearch Digital Library, Internet Archive, HathiTrust, PERSI |
 
 ## AI Accessibility Legend
 

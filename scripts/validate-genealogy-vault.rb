@@ -92,25 +92,58 @@ CORE_FILES.each do |file|
   errors << "duplicate lowercase core file #{lower}; use #{file}" if root_entries.include?(lower)
 end
 
+VALID_CERTAINTY = %w[proven probable possible disproven].freeze
+VALID_SOURCE_TYPES = %w[original derivative authored].freeze
+
 Dir[File.join(ROOT, "**/*.md")].sort.each do |path|
+  relative = rel(path)
+  next if relative.start_with?("_Toolkit/", "templates/")
+
   text = File.read(path)
-  errors << "#{rel(path)}: old confidence frontmatter remains" if text.match?(/^confidence:/)
+  errors << "#{relative}: old confidence frontmatter remains" if text.match?(/^confidence:/)
 
   data = frontmatter_for(path, errors)
+
+  if data.key?("source_type") && !data["source_type"].to_s.strip.empty?
+    unless VALID_SOURCE_TYPES.include?(data["source_type"].to_s)
+      errors << "#{relative}: invalid source_type '#{data["source_type"]}' (expected original, derivative, or authored)"
+    end
+  end
+
+  if data.key?("certainty") && !data["certainty"].to_s.strip.empty?
+    cert = data["certainty"].to_s
+    if !VALID_CERTAINTY.include?(cert)
+      errors << "#{relative}: invalid certainty '#{cert}'"
+    elsif %w[probable possible].include?(cert)
+      rationale = data["reason"] || data["certainty_rationale"]
+      if rationale.to_s.strip.empty?
+        errors << "#{relative}: certainty '#{cert}' requires reason or certainty_rationale"
+      end
+    end
+  end
+
+  if data["certainty"].to_s == "proven" && data["is_ai_draft"] == true && data["human_verified"] != true
+    errors << "#{relative}: proven claim cannot rely on an unverified AI draft"
+  end
+
   next unless data["type"] == "person"
 
   %w[life_status evidence_tier profile_status].each do |key|
-    errors << "#{rel(path)}: person file missing #{key}" unless data.key?(key)
+    errors << "#{relative}: person file missing #{key}" unless data.key?(key)
   end
 
-  if %w[living unknown].include?(data["life_status"])
+  if data["life_status"] == "deceased" && data["is_living"] == true
+    errors << "#{relative}: deceased person has conflicting is_living: true"
+  end
+
+  if %w[living unknown].include?(data["life_status"]) || data["is_living"] == true
     %w[born died].each do |key|
-      errors << "#{rel(path)}: #{data["life_status"]} person must not expose exact #{key} date" if exact_date?(data[key])
+      errors << "#{relative}: #{data["life_status"] || "living"} person must not expose exact #{key} date" if exact_date?(data[key])
     end
 
     body = text.split(/^---\s*$/, 3)[2] || text
     if exact_private_date_in_body?(body)
-      errors << "#{rel(path)}: #{data["life_status"]} person body contains exact date-like private detail"
+      errors << "#{relative}: #{data["life_status"] || "living"} person body contains exact date-like private detail"
     end
   end
 end

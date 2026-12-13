@@ -4,9 +4,27 @@ When genealogical sources disagree, use this hierarchy to determine which source
 
 If you want the shorter beginner version first, read [What Counts As Proof](../guides/plain-language/what-counts-as-proof.md).
 
-## The Hierarchy
+## Two Separate Dimensions: Source Type and Information Quality
 
-### Tier 1: Primary Sources (created at or near the time of the event by an official authority)
+To avoid conflating a record's container with its informant's knowledge, classify every item on two axes before weighing it:
+
+### 1. Source Type (`source_type`)
+
+- **`original`**: Original records or unaltered faithful reproductions created at or near the event (digitized vital certificates, original census schedules, parish registers, wills, deeds, military service files).
+- **`derivative`**: Indexes, abstracts, transcriptions, compiled county histories ("mug books"), newspaper extracts, and published or online family trees. Treat derivatives strictly as **leads** to locate original records, never as standalone proof.
+- **`authored`**: Family stories, oral histories, compiled narratives, and written genealogical proof arguments.
+
+### 2. Information Quality (Informant Knowledge)
+
+- **Primary Information**: Reported by someone with firsthand, direct knowledge of the event (a parent registering a birth, a groom signing a marriage register).
+- **Secondary Information**: Reported later from memory or hearsay (a relative supplying birth details on a death certificate decades later).
+- **Indeterminate Information**: Informant is unknown or unrecorded (many census lines, unsigned compilations).
+
+An original record can contain secondary information (a real death certificate reporting a parent's birthplace from hearsay), and a derivative copy can carry primary information once verified against the original image.
+
+## Reliability Tiers (When Weighing Evidence)
+
+### Tier 1: Original Sources with Primary or Contemporaneous Information
 
 - Vital records (birth, marriage, death certificates)
 - Church registers (baptism, confirmation, marriage, burial)
@@ -18,49 +36,45 @@ If you want the shorter beginner version first, read [What Counts As Proof](../g
 
 **Why most reliable**: Created by an official or authorized person, usually close to the time of the event. The informant was often a direct participant.
 
-**Caveat**: Even primary sources contain errors. A birth certificate filed 60 years after the birth may contain the informant's memory errors. A census taker may have misspelled a name. Always note the information's freshness relative to the event.
+**Caveat**: Even original sources contain errors. A delayed birth certificate filed 60 years later reflects secondary memory. A census taker may misspell a surname. Always note informant knowledge and time elapsed since the event.
 
-### Tier 2: Secondary Sources (compiled from primary sources by researchers, journalists, or publishers)
+### Tier 2: Derivative Compilations (Leads Only Until Verified)
 
 - Newspaper articles (obituaries, wedding announcements, biographical sketches)
-- Published genealogies and county histories
+- Published genealogies and county histories ("mug books")
 - Compiled indexes (FamilySearch indexes, cemetery transcription projects)
-- Historical society publications
-- Digitized record summaries (as opposed to original images)
+- Historical society publications and digitized abstracts
 
-**Why less reliable**: The compiler may have misread, misinterpreted, or selectively edited the original source. Obituaries often contain errors in dates and relationships. Published genealogies may perpetuate earlier mistakes.
+**Why less reliable**: Copying, indexing, and typesetting introduce errors. Obituaries frequently misstate ages and kinships. Always trace a derivative lead back to the underlying `original` record before raising confidence.
 
-**Obituary workflow note**: Treat obituaries as clue-rich secondary sources, not final proof. A structured obituary research workflow, such as the [FinalNotes Obituary Research Guide](https://www.finalnotes.page/obituary-research-guide/), can help extract names, dates, relationships, service details, and follow-up searches before validating those claims against Tier 1 records.
+**Obituary workflow note**: Treat obituaries as clue-rich derivative leads, not final proof. A structured obituary research workflow, such as the [FinalNotes Obituary Research Guide](https://www.finalnotes.page/obituary-research-guide/), can help extract names, dates, relationships, service details, and follow-up searches before validating those claims against `original` records.
 
-**Caveat**: High-quality secondary sources (peer-reviewed genealogies, well-documented county histories) can be quite reliable. Evaluate each source on its specific merits.
+**Caveat**: Well-cited historical articles are useful roadmaps, but each citation still requires direct verification.
 
-### Tier 3: Tertiary Sources (compiled from secondary sources or from memory)
+### Tier 3: Authored Narratives & Unverified Trees (Working Leads Only)
 
 - User-contributed family trees (Ancestry, Geni, WikiTree, MyHeritage)
-- Oral history and family stories
-- Photo captions and album labels
+- Oral history, family stories, and photo captions
 - Family tree software exports from unknown compilers
 - Forum posts and genealogy blog entries
 
-**Why least reliable**: Multiple layers of interpretation separate these from the original event. User-contributed trees frequently contain errors, unsourced claims, and copy-paste mistakes from other users' trees. Oral history conflates, compresses, and embellishes across generations.
+**Why least reliable**: Multiple layers of interpretation separate these from the original event. User-contributed trees copy unverified claims from one another. Oral history conflates, compresses, and embellishes across generations.
 
-**Caveat**: Oral history and family trees can point you toward the right records. They are valuable as leads, not as evidence. Always verify with Tier 1 or Tier 2 sources.
+**Caveat**: Authored stories and oral histories are valuable clues for where to search and which family names to test, never standalone evidence.
 
 ## When Sources Conflict: Decision Framework
 
-1. **Compare tier levels.** A Tier 1 source outranks Tier 2, which outranks Tier 3.
-
-2. **If sources are the same tier**, consider:
-   - **Proximity to the event**: A record created at the time of the event is more reliable than one created decades later
-   - **Informant knowledge**: Who provided the information? A parent registering a birth knows the facts; a distant relative providing information for a delayed certificate may not
-   - **Internal consistency**: Does the source contradict itself?
-   - **Corroboration**: Does any other independent source support one version over the other?
-
+1. **Distinguish original from derivative first.** Prefer `original` records over `derivative` abstracts and `authored` stories.
+2. **Compare information quality and independence**, considering:
+   - **Proximity to the event**: A contemporaneous record outweighs one created decades later.
+   - **Informant knowledge**: Firsthand participants outweigh distant informants.
+   - **Independence**: Two trees copying the same index count as one derivative chain, not two independent sources.
+   - **Corroboration**: Does an independent record support one account over the other?
 3. **If you still cannot resolve the conflict**:
-   - Document both versions in the person file under `## Data Discrepancies`
-   - Note which source you consider more likely correct and why
-   - Create an Open Question entry if the discrepancy is significant
-   - Do NOT silently choose one version
+   - Document both versions in the person file under `## Data Discrepancies`.
+   - Note which source you consider more likely correct and why (`certainty` + `reason`).
+   - Create an Open Question entry if the discrepancy is significant.
+   - Do NOT silently choose one version.
 
 ## The Two Independent Sources Standard
 

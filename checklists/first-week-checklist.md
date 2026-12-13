@@ -4,10 +4,11 @@ Use this before your first autonomous prompt.
 
 ## Set Up
 
+- [ ] Work known to unknown: start with yourself, parents, grandparents, living relatives, and home sources (vital certificates, obituaries, letters, photos, yearbooks, family mementos) before searching online trees.
 - [ ] Copy `vault-template/` into a new genealogy folder.
 - [ ] Open `Family_Tree.md`.
 - [ ] Add only people and facts you already know.
-- [ ] Mark living people as `Living` or `life_status: living`.
+- [ ] Mark living people as `Living`, `life_status: living`, and `is_living: true`.
 - [ ] Leave unknown dates blank instead of guessing.
 
 ## Source What You Know

@@ -53,3 +53,35 @@ Artwork, popular or county histories without citations, family legends, and gene
 - Clear or compact the session between research questions. Before compacting or ending, write a handoff entry in `Research_Log.md` (findings, decisions, next step) so the next session starts from the vault, not from a long chat.
 - Match the model and reasoning effort to the job: a smaller model for log entries, frontmatter fixes, and citation formatting; a larger one for conflicting evidence and proof arguments.
 - Disconnect tools and connectors the run does not need. Their definitions take up context in every session.
+
+## Four-Tier Task-to-Model Routing Matrix
+
+Route each step to the lowest-cost tier that handles it reliably without leaking private data:
+
+| Tier | Target | Use For |
+|---|---|---|
+| Tier 0 (0 tokens) | Local scripts (`scripts/validate-genealogy-vault.rb`, local SQLite index, `grep`, `rtk`) | Searching `Research_Log.md`, link and privacy checks, GEDCOM diffs, conflict scans, age-window math |
+| Tier 1 (Cheapest or Local) | Haiku, Gemini Flash, Free OpenAI (public only), or local Ollama | Frontmatter tagging, negative-search log entries, CSV cataloging, template scaffolding, short summaries |
+| Tier 2 (Balanced) | Sonnet or Gemini Pro | Multi-record extraction drafts (`is_ai_draft: true`), correspondence drafts, code edits, test writing |
+| Tier 3 (Frontier) | Opus or high-reasoning Pro | Identity disambiguation (same-name or rival-parent cases), hard paleography, conflicting evidence analysis, GPS proofs |
+
+## Prompt Cache Preservation
+
+- Keep the main conversation thread sticky on one model and effort level rather than switching models mid-session (switching invalidates the prompt prefix cache, multiplying input cost).
+- Offload routine file lookups or grep sweeps to cheaper subagents rather than changing the main thread model.
+- Keep `CLAUDE.md` short and load specialist skills or archive guides on demand instead of pinning large instructions into every session.
+- Disable editor autosave hooks that mutate diagnostics mid-turn when working in long sessions, and avoid waiting near the 5-minute cache expiry window between turns.
+
+## Two-Zone Routing and Compression Stack
+
+Keep public coding work and private genealogy work strictly separated. Secret-free templates live in `data/routing-templates/`:
+
+1. **Private genealogy zone (`vault-private` in `data/routing-templates/omniroute-combos.json`)**:
+   - Use OmniRoute's `cache-optimized` / `auto/subscription` routing restricted to trusted zero-retention subscriptions (Claude Code Pro, paid Gemini) or local Ollama.
+   - Exclude free third-party tiers and disable `api.getnadir.com` (`NADIR_ROUTE_DISABLE=1`, `NADIR_ROUTE_LOG=off`).
+   - Run local CLI and context tools offline (`HEADROOM_OFFLINE=1`; disable Keep-Warm pings in `token-optimizer` so idle sessions do not burn quota).
+2. **Public coding zone (`coding-value` in `data/routing-templates/omniroute-combos.json`)**:
+   - Maximize expiring 5-hour and weekly quotas first (`expiry-first` / `auto/thrifty`) across Claude Code Pro and Gemini/Antigravity, stepping down to Free OpenAI tiers on simple tasks.
+   - Use `rtk` for local shell output compression (and turn off duplicate Bash rewriting in other hook plugins so tools do not double-fire).
+   - Reserve lean vendor-neutral prompts (`universal/core.md`) strictly for non-Claude models routed through OmniRoute; never inject duplicate system prompts into Claude Code.
+

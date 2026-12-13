@@ -1,7 +1,7 @@
 ---
 type: archive-guide
 title: "Scotland"
-last_verified: 2026-05-19
+last_verified: 2026-12-13
 access_checked: manual
 tags: [genealogy, archives]
 ---
@@ -14,36 +14,43 @@ Scottish genealogical records are generally considered better organized than Eng
 
 ### ScotlandsPeople
 - **URL**: https://www.scotlandspeople.gov.uk/
-- **Coverage**: Statutory registers of births, marriages, and deaths (1855+); Old Parochial Records (OPRs, some from 1553); census records (1841 to 1921); wills and testaments (1513+); Catholic parish registers; divorce records; coats of arms
-- **Cost**: Pay-per-view credits system (£7 for 30 page credits). Index searches are free; viewing images costs credits.
+- **Coverage**: Statutory registers of births, marriages, and deaths (1855+); Old Parish Registers (OPRs, 1553 to 1854); Catholic registers; census records (1841 to 1921); wills (1513 to 1925); Valuation Rolls; coats of arms.
+- **Cost**: Freemium index (`freemium_index`): free account and index search; pay-per-view credits for images.
 - **Searchable**: Yes (by name, date range, parish, event type)
 - **AI accessibility**: Browser-only (requires login and credit purchase to view images)
-- **Note**: This is the single most important resource for Scottish genealogy. Most other platforms have only a subset of what ScotlandsPeople holds.
+- **Note**: This is the single most important resource for Scottish genealogy.
 
 ### National Records of Scotland (NRS)
 - **URL**: https://www.nrscotland.gov.uk/
-- **Coverage**: The government authority behind ScotlandsPeople. Physical archives in Edinburgh hold original records and collections not yet digitized.
-- **Cost**: Free to search catalogs; reading room access is free with registration
+- **Coverage**: Official catalog, research guides, and National Register of Archives for Scotland (NRAS) surveys.
+- **Cost**: Free (`open`)
 - **AI accessibility**: Catalog is AI-readable
+
+### National Library of Scotland (NLS)
+- **URLs**: https://maps.nls.uk and https://digital.nls.uk
+- **Coverage**: Geo-referenced historic Ordnance Survey maps, Scottish Post Office Directories (1773 to 1911), and Scottish Family Histories.
+- **Cost**: Free (`open`)
+
+### Statistical Accounts, Society of Antiquaries, and ScotlandsFamily
+- **Statistical Accounts of Scotland** (https://stataccscot.edina.ac.uk): 1790s and 1830s to 1840s parish reports (`open`).
+- **Proceedings of the Society of Antiquaries of Scotland** (https://journals.socantscot.org): Open-access scholarly journal, 1851 to present (`open`).
+- **ScotlandsFamily** (https://www.scotlandsfamily.com): Parish maps and gazetteers (`open`).
+
+### Regional Repositories & Societies
+- **Scottish Council on Archives Directory** (https://www.scottisharchives.org.uk) and **SAFHS** (https://www.safhs.org.uk).
+- Regional centers: Highland Archive Centre, Glasgow City Archives, Edinburgh City Archives, Aberdeen City and Aberdeenshire Archives.
 
 ### FamilySearch (Scotland collections)
 - **URL**: https://www.familysearch.org/
-- **Coverage**: Some indexed Scottish church and civil records, but significantly less comprehensive than ScotlandsPeople
-- **Cost**: Free (account required)
+- **Coverage**: Some indexed Scottish church and civil records, though less comprehensive than ScotlandsPeople.
+- **Cost**: Free (`free_account`)
 - **AI accessibility**: Browser-only for individual records
 
-### FindMyPast
-- **URL**: https://www.findmypast.co.uk/
-- **Coverage**: Scottish newspaper archives (British Newspaper Archive), some parish records
+### FindMyPast and Ancestry
+- **URLs**: https://www.findmypast.co.uk/ and https://www.ancestry.co.uk/
+- **Coverage**: Scottish newspaper archives (British Newspaper Archive), some parish records, census transcriptions, and military records.
 - **Cost**: Subscription
 - **AI accessibility**: Browser-only (subscription required)
-
-### Ancestry
-- **URL**: https://www.ancestry.co.uk/
-- **Coverage**: Some Scottish collections including census transcriptions and military records
-- **Cost**: Subscription
-- **AI accessibility**: Browser-only (subscription required)
-- **Note**: For Scottish research, ScotlandsPeople is almost always the better primary source. Ancestry and FindMyPast are supplementary.
 
 ## Statutory Registration (1855 onward)
 

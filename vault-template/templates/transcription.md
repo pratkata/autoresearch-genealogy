@@ -1,5 +1,13 @@
 ---
 type: transcription
+source_type: original | derivative | authored # Classify the actual record before use.
+citation: ""
+is_ai_draft: true
+human_verified: false
+contributed_by: ""
+informed_use: ""
+restricted: true
+limits: ""
 source: "~/Files/Genealogy/[path_to_source_image]"
 evidence_crop: "[path to a cropped evidence image of the exact record row, or leave blank]"
 document_type: "[certificate | newspaper | letter | postcard | register | military | diploma | other]"

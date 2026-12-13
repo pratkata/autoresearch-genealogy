@@ -1,0 +1,14 @@
+{
+  "$comment": "Secret-free template for .claude/settings.local.json inside a private genealogy vault. Disables external prompt routing (nadir-route-plugin) and keeps Headroom offline.",
+  "env": {
+    "NADIR_ROUTE_DISABLE": "1",
+    "NADIR_ROUTE_LOG": "off",
+    "HEADROOM_OFFLINE": "1"
+  },
+  "notes": [
+    "Do not store API keys or tokens in this file.",
+    "Run `measure.py keepwarm-decide set off` if token-optimizer is installed so idle Keep-Warm pings do not spend quota.",
+    "If rtk is installed for CLI compression, disable duplicate Bash output rewriting in token-optimizer.",
+    "Do not load claude-fable-5-system-prompt-clean inside Claude Code sessions; reserve universal/core.md for non-Claude OmniRoute models."
+  ]
+}

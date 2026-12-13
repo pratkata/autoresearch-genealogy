@@ -1,5 +1,17 @@
 ---
 type: region
+place_as_recorded: ""
+date_range: ""
+country_or_sovereign_nation: ""
+top_level_division: ""
+intermediate_division: ""
+local_civil_unit: ""
+ecclesiastical_or_community_unit: ""
+micro_land_description: ""
+modern: ""
+boundary_changes_noted: ""
+primary_repositories: []
+source_citation_id: ""
 created: YYYY-MM-DD
 tags: [genealogy, regions, country-name, region-name]
 evidence_tier: strong_signal | moderate_signal | speculative
