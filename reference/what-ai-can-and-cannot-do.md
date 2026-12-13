@@ -66,4 +66,12 @@ The best results come from a partnership:
 - **First session**: Expect organization, source triage, and a few reviewed leads. Do not measure success by how many ancestors were added.
 - **Accuracy**: Plan to review every AI-suggested ancestor. Treat any unreviewed addition as a lead, not a fact.
 - **Diminishing returns**: Early sessions find obvious sources. Subsequent sessions target harder-to-find records and require more specialized searches.
-- **Dead ends**: Some ancestors simply cannot be found through free online sources. Accept that some questions may require paid databases, archive visits, or professional help
+- **Dead ends**: Some ancestors simply cannot be found through free online sources. Accept that some questions may require paid databases, archive visits, or professional help.
+
+## Responsible AI Guardrails (Coalition for Responsible AI in Genealogy)
+
+1. **Verify against original sources**: Treat every AI-generated transcription, summary, translation, or extraction as an unverified draft (`is_ai_draft: true`, `human_verified: false`) until a human checks it line by line against the original record.
+2. **Material disclosure**: Disclose when AI materially shapes, translates, or drafts narrative content before exporting or sharing summaries with family members.
+3. **Data protection**: Never send private living-person PII, contributor-restricted family stories, or raw genetic/DNA data to untrusted third-party or free-tier AI endpoints without explicit consent (`consent_recorded: true`) and verified zero-retention guarantees.
+4. **Emotional impact and harm**: Never publish or share known falsehoods or unverified, potentially derogatory claims. Weigh the impact on living relatives before sharing sensitive findings.
+

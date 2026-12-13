@@ -1,7 +1,7 @@
 ---
 type: archive-guide
 title: "Canada"
-last_verified: 2026-05-19
+last_verified: 2026-12-13
 access_checked: manual
 tags: [genealogy, archives]
 ---
@@ -13,11 +13,30 @@ Canadian genealogical research is split between federal and provincial jurisdict
 ## Key Databases
 
 ### Library and Archives Canada (LAC)
-- **URL**: https://www.bac-lac.gc.ca/
-- **Coverage**: Federal records: census (1825 to 1921), immigration and passenger lists (1865 to 1935), military service records, land grants, citizenship records, naturalization indexes.
-- **Cost**: Free
+- **URL**: https://library-archives.canada.ca/eng/collection/research-help/genealogy-family-history
+- **Coverage**: Federal records: censuses (1825 to 1931), WWI personnel files, immigration and passenger lists (1865 to 1935), border crossings, Home Children, Western Land Grants, divorce indexes, and naturalization indexes.
+- **Cost**: Free (`open`)
 - **Searchable**: Yes (catalog and indexed collections)
 - **AI accessibility**: Partially AI-searchable. Catalog and some indexed records are structured; many collections are browse-only images.
+
+### Canadiana and Héritage
+- **URLs**: https://www.canadiana.ca and https://heritage.canadiana.ca
+- **Coverage**: Digitized books, city and county directories, newspapers, and LAC archival microfilms (Héritage).
+- **Cost**: Free (`open`)
+- **Searchable**: Yes (full-text search of digitized text and browseable microfilm series)
+- **AI accessibility**: AI-searchable for digitized text collections; browse-only for microfilm reels.
+
+### AutomatedGenealogy.com
+- **URL**: http://automatedgenealogy.com
+- **Coverage**: Volunteer-transcribed Canadian federal censuses (1851/52, 1901, 1906 Prairie, 1911).
+- **Cost**: Free (`open`)
+- **Searchable**: Yes (by name, province, district)
+- **AI accessibility**: AI-searchable. Results are structured HTML.
+
+### ARCHIVESCANADA and CanadaGenWeb
+- **URLs**: https://archivescanada.ca and https://canadagenweb.org
+- **Coverage**: National archival descriptions catalog and volunteer provincial/county genealogy portals.
+- **Cost**: Free (`open`)
 
 ### Ancestry.ca
 - **URL**: https://www.ancestry.ca/
@@ -28,32 +47,18 @@ Canadian genealogical research is split between federal and provincial jurisdict
 ### FamilySearch (Canada collections)
 - **URL**: https://www.familysearch.org/
 - **Coverage**: Indexed and image collections from all provinces. Includes church records, civil registration indexes, and land records.
-- **Cost**: Free (account required)
+- **Cost**: Free (`free_account`)
 - **AI accessibility**: Browser-only for individual records
-
-### Canadiana
-- **URL**: https://www.canadiana.ca/
-- **Coverage**: Digitized historical publications, city and county directories, and some vital records.
-- **Cost**: Free
-- **Searchable**: Yes (full-text search of digitized materials)
-- **AI accessibility**: AI-searchable for digitized text collections
-
-### AutomatedGenealogy.com
-- **URL**: https://automatedgenealogy.com/
-- **Coverage**: Indexed 1901, 1906, and 1911 Canadian federal censuses. Volunteer-transcribed.
-- **Cost**: Free
-- **Searchable**: Yes (by name, province, district)
-- **AI accessibility**: AI-searchable. Results are structured HTML.
 
 ### Quebec PRDH (Programme de recherche en demographie historique)
 - **URL**: https://www.prdh-igd.com/
-- **Coverage**: Complete reconstruction of Quebec's population from 1621 to 1799, built from Catholic parish registers. The most complete historical demographic database of any population in the world. Includes baptisms, marriages, burials, and family reconstitutions.
+- **Coverage**: Complete reconstruction of Quebec's population from 1621 to 1799, built from Catholic parish registers.
 - **Cost**: Paid (subscription or per-query)
 - **Searchable**: Yes (by name, date, parish)
 - **AI accessibility**: Browser-only (requires login)
 
 ### BMS2000
-- **Coverage**: Quebec vital events from Catholic parish registers: baptisms (B), marriages (M), and burials (S, for "sepulture"). Extends coverage beyond the PRDH into the 1800s and 1900s.
+- **Coverage**: Quebec vital events from Catholic parish registers: baptisms (B), marriages (M), and burials (S, for "sepulture"), extending into the 1800s and 1900s.
 - **Cost**: Paid
 - **Searchable**: Yes (by name, date, parish)
 - **AI accessibility**: Browser-only (requires login)
@@ -71,10 +76,11 @@ Canadian census history reflects the country's colonial past. Early censuses wer
 | 1901 | Federal | Indexed on AutomatedGenealogy.com and Ancestry.ca. |
 | 1906 | Federal | Prairie provinces only (Alberta, Saskatchewan, Manitoba). |
 | 1911 | Federal | Indexed on AutomatedGenealogy.com and Ancestry.ca. |
-| 1921 | Federal | The most recent census available to the public. |
-| 1931 onward | Not released | 92-year privacy rule. The 1931 census will be released in 2023. |
+| 1921 | Federal | Available on LAC and Ancestry.ca. |
+| 1931 | Federal | Released to the public on LAC (after the 92-year privacy rule). |
+| 1941 onward | Not released | Subject to Canada's 92-year privacy rule. |
 
-The 1881 census is the best starting point for free research; it is comprehensively indexed on FamilySearch and available at no cost.
+The 1881 and 1931 federal censuses on FamilySearch and LAC are strong starting points for free research.
 
 ## Vital Records by Province
 

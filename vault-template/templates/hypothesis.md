@@ -1,5 +1,9 @@
 ---
 type: hypothesis
+certainty: possible # proven | probable | possible | disproven (retain disproven hypotheses to avoid repeat searches)
+citation: ""
+reason: ""
+review: true
 status: open | supported | refuted | superseded
 created: YYYY-MM-DD
 updated: YYYY-MM-DD

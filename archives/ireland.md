@@ -1,7 +1,7 @@
 ---
 type: archive-guide
 title: "Ireland"
-last_verified: 2026-05-19
+last_verified: 2026-12-13
 access_checked: manual
 tags: [genealogy, archives]
 ---
@@ -13,69 +13,68 @@ Irish genealogical research is uniquely difficult. The 1922 Four Courts fire des
 ## Key Databases
 
 ### IrishGenealogy.ie
-- **URL**: https://www.irishgenealogy.ie/
-- **Coverage**: Civil registration: births (1864+), marriages (1845+ for non-Catholic, 1864+ for all denominations), deaths (1864+). Church records from some parishes.
-- **Cost**: Free
+- **URL**: https://www.irishgenealogy.ie
+- **Coverage**: Civil registration indexes and images (Births 1864 to 1925, Marriages 1845 to 1950, Deaths 1864 to 1975, rolling privacy windows) plus select church records.
+- **Cost**: Free (`open`)
 - **Searchable**: Yes (by name, date range, event type, registration district)
 - **AI accessibility**: AI-searchable. Results are structured HTML.
 
-### Census 1901 and 1911
-- **URL**: http://www.census.nationalarchives.ie/
-- **Coverage**: The only surviving complete Irish censuses. Household returns with names, ages, occupations, religion, literacy, birthplace (county), and Irish language ability.
-- **Cost**: Free
+### National Archives of Ireland (NAI)
+- **URL**: https://www.genealogy.nationalarchives.ie
+- **Coverage**: 1901 and 1911 Censuses (plus the 1926 Census rollout starting April 2026), Tithe Applotment Books (1823 to 1837), Soldiers' Wills, Will Calendars (1858 to 1922), and Valuation House/Field Books.
+- **Cost**: Free (`open`)
 - **Searchable**: Yes (by name, townland, county)
 - **AI accessibility**: AI-searchable. Both index and original images available.
 
 ### National Library of Ireland Catholic Parish Registers
-- **URL**: https://registers.nli.ie/
-- **Coverage**: Microfilmed Catholic parish registers, mostly 1740s to 1880s. Baptisms, marriages, and some burials.
-- **Cost**: Free
+- **URL**: https://registers.nli.ie
+- **Coverage**: Over 1,000 digitized Catholic parish registers, mostly 1740s to 1880s. Baptisms, marriages, and some burials. Cross-reference indexes on FamilySearch.
+- **Cost**: Free (`open`)
 - **Searchable**: Browse-only (navigate by diocese and parish)
 - **AI accessibility**: Browser-only. Records are scanned microfilm images.
 
-### Griffith's Valuation
-- **URL**: https://www.askaboutireland.ie/griffith-valuation/
-- **Coverage**: 1847 to 1864 property valuation covering all of Ireland. Lists every head of household, the townland, landlord, and property description.
-- **Cost**: Free
+### Griffith's Valuation (Ask About Ireland)
+- **URL**: https://www.askaboutireland.ie/griffith-valuation
+- **Coverage**: 1847 to 1864 property valuation covering all of Ireland plus historic Ordnance Survey maps. Lists every head of household, townland, landlord, and property description.
+- **Cost**: Free (`open`)
 - **Searchable**: Yes (by surname and county/parish)
 - **AI accessibility**: AI-searchable. Results are structured tables.
-- **Note**: The single most important census substitute for Irish research.
 
-### Tithe Applotment Books (1820s to 1830s)
-- **Coverage**: Pre-famine record of land occupiers liable for tithes. Covers most of rural Ireland.
-- **Cost**: Free (available on FamilySearch and FindMyPast)
-- **Searchable**: Indexed on FindMyPast; browse-only images on FamilySearch
-- **AI accessibility**: Varies by platform
+### Townlands.ie, Logainm.ie, Virtual Record Treasury, and CELT
+- **URLs**: https://www.townlands.ie, https://www.logainm.ie, https://virtualtreasury.ie, https://celt.ucc.ie
+- **Coverage**: Geographic and townland references, Irish placenames database, reconstructed Four Courts archival surrogates, and historical texts.
+- **Cost**: Free (`open`)
 
-### HistoricGraves.com
-- **URL**: https://www.historicgraves.com/
-- **Coverage**: Community-sourced graveyard inscription database across Ireland
-- **Cost**: Free
-- **Searchable**: Yes (by name, graveyard, county)
-- **AI accessibility**: AI-searchable
-
-### FindMyPast
-- **URL**: https://www.findmypast.ie/
-- **Coverage**: Largest subscription collection of Irish records. Includes 1901 and 1911 censuses, Griffith's Valuation, Tithe Applotment Books, Catholic parish registers, landed estates court records, newspapers.
-- **Cost**: Subscription
-- **AI accessibility**: Browser-only (subscription required)
-
-### Ancestry.com
-- **URL**: https://www.ancestry.com/
-- **Coverage**: Irish collections including Landed Estates Court records, some indexed civil and church records
-- **Cost**: Subscription
-- **AI accessibility**: Browser-only (subscription required)
+### Irish Graveyards and Historic Graves
+- **URLs**: https://www.irishgraveyards.ie and https://historicgraves.com
+- **Coverage**: Headstone surveys, inscriptions, and GPS-tagged graveyard records across Ireland.
+- **Cost**: Free (`open`)
 
 ### PRONI (Public Record Office of Northern Ireland)
 - **URL**: https://www.nidirect.gov.uk/proni
-- **Coverage**: Records for the six counties of Northern Ireland (Antrim, Armagh, Derry, Down, Fermanagh, Tyrone). Church records, estate papers, valuation records.
-- **Cost**: Free online access to some collections
+- **Coverage**: Northern Ireland Will Calendars (1858 to 1965), Ulster Covenant (1912), Valuation Revision Books (1864 to 1933), church records, and estate papers for the six counties.
+- **Cost**: Free (`open`)
 - **AI accessibility**: Partially AI-readable
+
+### County Libraries and Military Archives of Ireland
+- **URLs**: https://www.clarelibrary.ie and https://www.militaryarchives.ie
+- **Coverage**: Clare County Library, Cork City and County Archives, Donegal and Mayo County Libraries; Military Archives of Ireland (Bureau of Military History 1913 to 1921, Military Service Pensions, 1922 Army Census).
+- **Cost**: Free (`open`)
+
+### RootsIreland
+- **URL**: https://www.rootsireland.ie
+- **Coverage**: County heritage centre parish and civil transcripts (`freemium_index`: free index search, paid subscription to view full transcripts).
+
+### FindMyPast and Ancestry
+- **URLs**: https://www.findmypast.ie/ and https://www.ancestry.com/
+- **Coverage**: Irish collections including censuses, parish registers, Landed Estates Court records, and newspapers.
+- **Cost**: Subscription
+- **AI accessibility**: Browser-only (subscription required)
 
 ### FamilySearch (Ireland collections)
 - **URL**: https://www.familysearch.org/
-- **Coverage**: Indexed civil registration, some church records, Tithe Applotment Books
-- **Cost**: Free (account required)
+- **Coverage**: Indexed civil registration, Catholic parish register indexes, and Tithe Applotment Books.
+- **Cost**: Free (`free_account`)
 - **AI accessibility**: Browser-only for individual records
 
 ## Census Substitutes

@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "description": "Two-zone OmniRoute combo and key-template specifications for Claude Code Pro, Gemini/Antigravity, Free OpenAI, and optional local Ollama. Zero secrets included.",
+  "zones": {
+    "coding-value": {
+      "purpose": "Public code repositories and non-sensitive engineering tasks. Maximizes included subscription quota across Claude Code Pro and Gemini/Antigravity, then falls back to Free OpenAI or free cloud tiers.",
+      "privacy_level": "public_only",
+      "allow_free_cloud_tiers": true,
+      "allow_external_router_nadir": true,
+      "non_claude_system_prompt": "claude-fable-5-system-prompt-clean/universal/core.md",
+      "omniroute_combo": {
+        "name": "coding-value",
+        "strategy": "expiry-first",
+        "fallback_virtual_id": "auto/thrifty",
+        "preferred_rungs": [
+          {
+            "rung": "subscription",
+            "providers": [
+              "claude (oauth, hard-stop)",
+              "antigravity (oauth, hard-stop)"
+            ],
+            "note": "Spend expiring 5-hour or weekly subscription quota before metered or free tiers."
+          },
+          {
+            "rung": "free",
+            "providers": [
+              "free-openai-or-free-catalog-models"
+            ],
+            "note": "Simple formatting, summaries, docstrings, and boilerplate when subscription headroom is low."
+          }
+        ]
+      },
+      "task_routing": {
+        "tier_0_zero_tokens": "Run rtk, git, grep, and test suites locally before invoking a model.",
+        "tier_1_simple": "Use Haiku, Gemini Flash, or Free OpenAI for boilerplate, commits, formatting, and short summaries.",
+        "tier_2_balanced": "Use Sonnet or Gemini Pro for multi-file edits, refactors, and test authoring.",
+        "tier_3_frontier": "Use Opus or high-reasoning Pro for architecture, concurrency bugs, and hard planning."
+      }
+    },
+    "vault-private": {
+      "purpose": "Private genealogy vaults and any task containing living-person context or family uploads. Fail-closed privacy boundary.",
+      "privacy_level": "private_strict",
+      "allow_free_cloud_tiers": false,
+      "allow_external_router_nadir": false,
+      "omniroute_privacy_flags": {
+        "radar_sync": false,
+        "jev_strategy_enabled": false,
+        "router_strategy": "rules",
+        "model_access_mode": "restricted"
+      },
+      "omniroute_combo": {
+        "name": "vault-private",
+        "strategy": "cache-optimized",
+        "fallback_virtual_id": "auto/subscription",
+        "allowed_providers": [
+          "claude (oauth, subscription hard-stop)",
+          "antigravity (oauth, paid subscription hard-stop)",
+          "ollama (local)"
+        ],
+        "excluded_providers": [
+          "Free OpenAI tiers (unless zero-retention is confirmed)",
+          "Unverified free third-party aggregators",
+          "api.getnadir.com /v1/bucket or Nadir routerStrategy"
+        ],
+        "key_template_policy": {
+          "modelAccessMode": "restricted",
+          "combos": ["vault-private"],
+          "enableRadar": false,
+          "enableRollingFiveHourSpendLimit": true
+        }
+      },
+      "task_routing": {
+        "tier_0_zero_tokens": "Run local index/CLI tools first (for example Research Center SQLite search, grep, validate-genealogy-vault.rb).",
+        "tier_1_simple": "Use Haiku or local Ollama for frontmatter updates, negative-search log entries, and CSV cataloging.",
+        "tier_2_balanced": "Use Sonnet or paid Gemini Pro for transcription drafts (marked is_ai_draft: true), source extraction, and correspondence drafts.",
+        "tier_3_frontier": "Use Opus for identity disambiguation, difficult paleography, conflicting evidence analysis, and GPS proof arguments."
+      }
+    }
+  }
+}

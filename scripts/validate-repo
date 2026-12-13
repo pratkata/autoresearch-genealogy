@@ -310,6 +310,42 @@ def check_optional_privacy_denylist
   end
 end
 
+def check_data_files
+  require "json"
+  resources_path = File.join(ROOT, "data/genealogyResources.json")
+  unless File.exist?(resources_path)
+    error("data/genealogyResources.json: missing resource directory dataset")
+    return
+  end
+
+  resources = JSON.parse(File.read(resources_path))
+  error("data/genealogyResources.json: expected non-empty array") unless resources.is_a?(Array) && !resources.empty?
+  resources.each_with_index do |item, idx|
+    %w[name url region level category access_type notes].each do |key|
+      error("data/genealogyResources.json[#{idx}]: missing #{key}") if item[key].to_s.strip.empty?
+    end
+  end
+
+  %w[
+    data/regions.json
+    data/checklists.json
+    data/routing-templates/omniroute-combos.json
+    data/routing-templates/claude-settings-private-vault.json
+    checklists/gps-5-step-verification.md
+    checklists/archive-and-physical-handling.md
+    checklists/us-military-research-by-war.md
+  ].each do |rel_path|
+    full = File.join(ROOT, rel_path)
+    unless File.exist?(full)
+      error("#{rel_path}: missing required spec integration file")
+      next
+    end
+    JSON.parse(File.read(full)) if rel_path.end_with?(".json")
+  end
+rescue JSON::ParserError => e
+  error("data JSON invalid: #{e.message}")
+end
+
 check_prompts
 check_vault_frontmatter
 check_archive_frontmatter
@@ -318,6 +354,7 @@ check_readme_counts
 check_fixtures
 check_review_cards
 check_normie_usability
+check_data_files
 check_public_privacy_patterns
 check_first_run_routes
 check_optional_privacy_denylist

@@ -16,7 +16,7 @@ if [ ! -d "$VAULT_MIRROR" ]; then
   exit 1
 fi
 
-DIRS=(prompts review-cards guides workflows reference checklists walkthroughs)
+DIRS=(prompts review-cards guides workflows reference checklists walkthroughs archives data)
 
 for d in "${DIRS[@]}"; do
   if [ -d "$REPO/$d" ]; then

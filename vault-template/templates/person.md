@@ -1,12 +1,20 @@
 ---
 type: person
+is_living: true # Set false whenever life_status is deceased (with evidence of death).
+consent_recorded: false
+surname_variants: []
+review: true
 name: "[Full Name]"
 born: YYYY-MM-DD
 died: YYYY-MM-DD
 life_status: living | deceased | unknown
 family: "[Surname]"
 evidence_tier: strong_signal | moderate_signal | speculative
+certainty: proven | probable | possible | disproven
+reason: "[Required explanation when certainty is probable, possible, or disproven]"
 profile_status: complete | partial | stub
+audit_flagged: false
+last_audited: YYYY-MM-DD
 sources:
   - "[Source 1]"
   - "[Source 2]"

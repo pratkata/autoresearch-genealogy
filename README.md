@@ -67,26 +67,28 @@ Before using public AI tools or sharing exports, follow [Privacy Mode](guides/pr
 
 ### Vault Template (`vault-template/`)
 
-19 files: a complete Obsidian vault starter kit with YAML frontmatter, plain markdown, readable anywhere.
+21 files: a complete Obsidian vault starter kit with YAML frontmatter, plain markdown, readable anywhere.
 
 - **Core files**: Family tree, research log, open questions, data inventory, timeline, genetic profile, chromosome painting, witness network, unresolved persons, research strategy
-- **Templates**: Person, transcription, certificate, postcard, region, surname, hypothesis, draft letter
+- **Templates**: Person, transcription, certificate, postcard, region, jurisdiction profile, surname, hypothesis, draft letter, research query
 
 ### Archive Guides (`archives/`)
 
-24 country and region-specific guides covering where to find records, what is free vs paid, and what AI tools can access directly vs what requires a browser.
+27 country and region-specific guides covering where to find records, what is free vs paid, and what AI tools can access directly vs what requires a browser.
 
 **Europe**: Ireland, England/Wales, Scotland, France, Italy, Spain/Portugal, Germany, Netherlands, Austria, Hungary, Norway, Sweden, Poland, Russia/Ukraine
 
-**Americas**: USA (colonial, immigration, census, vital records), African American, Canada, Mexico/Latin America
+**Americas**: USA (colonial, immigration, census, vital records, military), African American, Native American, Canada, Mexico/Latin America
+
+**Asia**: India
 
 **Oceania**: Australia/New Zealand
 
-**Cross-national**: Jewish genealogy
+**Cross-national**: Jewish genealogy, Free Books and Periodicals
 
 ### Reference Guides (`reference/`)
 
-12 methodology documents: confidence tiers, source hierarchy, vault file manifest, DNA interpretation guardrails, naming conventions (patronymics, farm names, przydomki), GEDCOM format guide, common pitfalls, glossary, AI capabilities assessment, GitHub triage lane, token efficiency, and the case for autoresearch in genealogy.
+14 methodology documents: confidence tiers, source hierarchy, vault file manifest, DNA interpretation guardrails, naming conventions (patronymics, farm names, przydomki), GEDCOM format guide, common pitfalls, glossary, AI capabilities assessment, GitHub triage lane, token efficiency, jurisdiction profiles, free resource directory, and the case for autoresearch in genealogy.
 
 ### Workflows (`workflows/`)
 

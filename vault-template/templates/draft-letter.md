@@ -1,5 +1,8 @@
 ---
 type: draft
+# Lead with one question about one person or a close pair.
+# Subject: surname, place, and date range. Repeat names instead of ambiguous pronouns.
+# Use abt., aft., bef., b., m., d., or ca. when helpful. Review before sending.
 purpose: "[archive-request | oral-history-guide | record-order | research-inquiry]"
 target_institution: "[Name of archive, courthouse, or individual]"
 contact: "[Email, phone, or mailing address]"

@@ -1,14 +1,14 @@
 ---
 type: archive-guide
 title: "USA: Military Service Records"
-last_verified: 2026-06-23
+last_verified: 2026-12-13
 access_checked: manual
 tags: [genealogy, archives]
 ---
 
 # USA: Military Service Records
 
-US military service records are among the richest sources for 20th-century ancestors, and surviving pension and service files reach back to the Revolution. This guide focuses on the federal records that are searchable online, with an emphasis on the National Archives' Access to Archival Databases (AAD), which exposes several large indexed military datasets at no cost.
+US military service records are among the richest sources for 20th-century ancestors, and surviving pension and service files reach back to the Revolution. Follow [U.S. Military Research Checklist (By War)](../checklists/us-military-research-by-war.md) to work backward from recent conflicts to earlier wars.
 
 ## NARA Access to Archival Databases (AAD)
 
@@ -94,6 +94,16 @@ AAD is a set of selected electronic datasets, not a complete service-record repo
 - **Coverage**: Official Military Personnel Files, medical records, pension files
 - **Cost**: Free to next of kin; archival records (generally 62+ years after separation) open to the public
 - **AI accessibility**: Mail/online request only
+
+### Additional Free Military Portals (U.S. and Cross-Region)
+- **VA Gravesite Locator** (https://gravelocator.cem.va.gov) and **ABMC** (https://www.abmc.gov): U.S. national/state veterans cemeteries and overseas WWI/WWII burials (`open`).
+- **NARA History Hub** (https://historyhub.history.gov): Research guidance from NARA military archivists (`open`).
+- **DAR Ancestor Database** (https://services.dar.org/public/dar_research) and **SAR Patriot Index**: Revolutionary War service and lineage leads (`open`).
+- **Fold3 Free War of 1812 Pensions (`RG 15`)**: Free digitized pension files (`open`).
+- **BLM General Land Office** (https://glorecords.blm.gov): Federal bounty-land warrants for War of 1812 and Revolutionary War (`open`).
+- **Commonwealth (Canada, India, Ireland, Scotland)**: Commonwealth War Graves Commission (https://www.cwgc.org), Canadian Virtual War Memorial (https://www.veterans.gc.ca), LAC Military Heritage, and ICRC WWI POWs (https://grandeguerre.icrc.org).
+- **Ireland**: Military Archives of Ireland (https://www.militaryarchives.ie: BMH 1913 to 1921, Military Service Pensions, 1922 Army Census).
+- **Native American**: NARA Native American Military Guide (https://www.archives.gov/research/native-americans/military: Indian Scouts, Indian Companies, Code Talkers).
 
 ## Search Strategy
 
