@@ -67,10 +67,10 @@ Before using public AI tools or sharing exports, follow [Privacy Mode](guides/pr
 
 ### Vault Template (`vault-template/`)
 
-21 files: a complete Obsidian vault starter kit with YAML frontmatter, plain markdown, readable anywhere.
+22 files: a complete Obsidian vault starter kit with YAML frontmatter, plain markdown, readable anywhere.
 
 - **Core files**: Family tree, research log, open questions, data inventory, timeline, genetic profile, chromosome painting, witness network, unresolved persons, research strategy
-- **Templates**: Person, transcription, certificate, postcard, region, jurisdiction profile, surname, hypothesis, draft letter, research query
+- **Templates**: Person, transcription, certificate, postcard, source citation, region, jurisdiction profile, surname, hypothesis, draft letter, research query
 
 ### Archive Guides (`archives/`)
 
@@ -88,7 +88,7 @@ Before using public AI tools or sharing exports, follow [Privacy Mode](guides/pr
 
 ### Reference Guides (`reference/`)
 
-14 methodology documents: confidence tiers, source hierarchy, vault file manifest, DNA interpretation guardrails, naming conventions (patronymics, farm names, przydomki), GEDCOM format guide, common pitfalls, glossary, AI capabilities assessment, GitHub triage lane, token efficiency, jurisdiction profiles, free resource directory, and the case for autoresearch in genealogy.
+15 methodology documents: confidence tiers, source hierarchy, journal citation styles, vault file manifest, DNA interpretation guardrails, naming conventions (patronymics, farm names, przydomki), GEDCOM format guide, common pitfalls, glossary, AI capabilities assessment, GitHub triage lane, token efficiency, jurisdiction profiles, free resource directory, and the case for autoresearch in genealogy.
 
 ### Workflows (`workflows/`)
 

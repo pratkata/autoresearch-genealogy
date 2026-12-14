@@ -329,8 +329,10 @@ def check_data_files
   %w[
     data/regions.json
     data/checklists.json
+    data/citationStyles.json
     data/routing-templates/omniroute-combos.json
     data/routing-templates/claude-settings-private-vault.json
+    reference/journal-citation-styles.md
     checklists/gps-5-step-verification.md
     checklists/archive-and-physical-handling.md
     checklists/us-military-research-by-war.md
