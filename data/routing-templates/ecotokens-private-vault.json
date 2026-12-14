@@ -1,0 +1,15 @@
+{
+  "$comment": "Secret-free reference settings aligned with ~/.config/ecotokens/config.json for private genealogy vaults. Keep Jev routing off, register the vault via `ecotokens router private add`, and keep word abbreviations disabled so transcriptions and citations remain verbatim.",
+  "debug": false,
+  "debuglog": false,
+  "ai_summary_enabled": false,
+  "abbreviations_enabled": false,
+  "exclusions": [],
+  "notes": [
+    "Choose either rtk OR ecotokens; never run both on PreToolUse/Bash simultaneously.",
+    "Run `ecotokens router off` before working inside a private genealogy vault.",
+    "Run `ecotokens router private add /path/to/genealogy-vault` so the path gate fails closed.",
+    "Keep abbreviations_enabled=false so historical spellings, names, and scholarly citations stay verbatim.",
+    "Keep debuglog=false unless diagnosing hooks locally, because ~/.config/ecotokens/debug.log captures command payloads."
+  ]
+}

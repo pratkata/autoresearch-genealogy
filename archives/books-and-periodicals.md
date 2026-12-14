@@ -1,7 +1,7 @@
 ---
 type: archive-guide
 title: "Free Books, Periodicals, and Published Compilations"
-last_verified: 2026-12-13
+last_verified: 2026-12-14
 access_checked: manual
 tags: [genealogy, archives, books, periodicals]
 ---
@@ -26,3 +26,10 @@ Digitized local histories, genealogical society journals, city directories, and 
 - **JSTOR Free Tier**: Up to 100 free read-online articles per month, valuable for Irish county historical journals (`freemium_index`).
 - **FIBIS Back Issues**: Free back issues of the Families in British India Society journal (`open`).
 - **Smithsonian Bureau of American Ethnology (BAE)**: Annual Reports and Bulletins digitized online (`open`).
+
+## Historic Newspapers & Chronicling America (`loc.gov` JSON API)
+
+- **URL**: `https://www.loc.gov/collections/chronicling-america/?fo=json` (`open`)
+- **Replacement for legacy HTML scrapers**: Use the official Library of Congress JSON endpoint (`?fo=json`) instead of brittle HTML BeautifulSoup scrapers when automating historic U.S. newspaper searches (1756–1963).
+- **Helper CLI**: [`scripts/chronam-search.py`](../scripts/chronam-search.py) builds filtered `loc.gov` API queries (`--dry-run` builds the offline URL; `--from-json` parses saved responses) and renders hits across EE 4th, CMOS 18th, NEHGR, NGSQ (Dec 2025), and TAG (`loc.gov` root domain).
+- **GPS rule for newspaper OCR**: Automated OCR transcripts are noisy and `derivative` (`is_ai_draft: true`). Always open and read the scanned page image (`url` / PDF / JP2) before citing an obituary, marriage notice, or legal advertisement as evidence.

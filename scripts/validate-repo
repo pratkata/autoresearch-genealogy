@@ -332,6 +332,8 @@ def check_data_files
     data/citationStyles.json
     data/routing-templates/omniroute-combos.json
     data/routing-templates/claude-settings-private-vault.json
+    data/routing-templates/ecotokens-private-vault.json
+    data/routing-templates/irish-census-mcp.json
     reference/journal-citation-styles.md
     checklists/gps-5-step-verification.md
     checklists/archive-and-physical-handling.md

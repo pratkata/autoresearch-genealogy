@@ -72,9 +72,17 @@ Route each step to the lowest-cost tier that handles it reliably without leaking
 - Keep `CLAUDE.md` short and load specialist skills or archive guides on demand instead of pinning large instructions into every session.
 - Disable editor autosave hooks that mutate diagnostics mid-turn when working in long sessions, and avoid waiting near the 5-minute cache expiry window between turns.
 
+## Output Discipline and Epistemic Rigor
+
+Distill the highest-leverage rules without bloating system prompts (keeping `CLAUDE.md` lean so every turn does not overpay input tokens):
+
+- **Minimal reading & terse output**: Read existing files before editing; never re-read unchanged files in the same session; skip files over 100 KB unless required (`grep` first); omit preambles, closers, and restatements; verify every file path, commit SHA, API signature, and command output before citing it.
+- **Anti-hallucination & anti-acquiescence**: Explicitly separate verified source facts, user-supplied premises, and inferences. Never invent dates, citations, URLs, or verification runs. If a user assumption contradicts a primary source or lacks support, flag the conflict plainly instead of rationalizing it.
+- **Avoid token-crushing JSON modes in genealogy**: Do not strip natural prose down to machine-only shorthand on GPS proof arguments, correspondence drafts, or source evaluations; reserve terse brevity for coding loops and tabular extractions.
+
 ## Two-Zone Routing and Compression Stack
 
-Keep public coding work and private genealogy work strictly separated. Secret-free templates live in `data/routing-templates/`:
+Keep public coding work and private genealogy work strictly separated. Secret-free templates live in [`data/routing-templates/`](../data/routing-templates/):
 
 1. **Private genealogy zone (`vault-private` in `data/routing-templates/omniroute-combos.json`)**:
    - Use OmniRoute's `cache-optimized` / `auto/subscription` routing restricted to trusted zero-retention subscriptions (Claude Code Pro, paid Gemini) or local Ollama.
@@ -82,6 +90,17 @@ Keep public coding work and private genealogy work strictly separated. Secret-fr
    - Run local CLI and context tools offline (`HEADROOM_OFFLINE=1`; disable Keep-Warm pings in `token-optimizer` so idle sessions do not burn quota).
 2. **Public coding zone (`coding-value` in `data/routing-templates/omniroute-combos.json`)**:
    - Maximize expiring 5-hour and weekly quotas first (`expiry-first` / `auto/thrifty`) across Claude Code Pro and Gemini/Antigravity, stepping down to Free OpenAI tiers on simple tasks.
-   - Use `rtk` for local shell output compression (and turn off duplicate Bash rewriting in other hook plugins so tools do not double-fire).
+   - Use [`Pare`](https://github.com/pratkata/Pare) structured MCP wrappers (`@paretools/git`, `@paretools/test`) selectively in public coding repos where typed JSON beats raw terminal text; skip extra coding MCPs in markdown-heavy genealogy sessions to avoid tool-schema token bloat.
+   - Reserve progressive MCP code-execution adapters (`mcp-code-execution-enhanced`) only when mounting 4+ active MCP servers simultaneously.
    - Reserve lean vendor-neutral prompts (`universal/core.md`) strictly for non-Claude models routed through OmniRoute; never inject duplicate system prompts into Claude Code.
+
+### CLI Context Compression: `ecotokens` vs. `rtk`
+
+Pick **one** CLI hook compressor (`rtk` for Bash-only OR `ecotokens` for Bash + `Read`/`Grep`/`Glob` outline compression across Claude Code and Antigravity) — never stack both on `Bash`, and never install monolithic hook/compressor bundles (`claude-god-mode/install.sh`) that layer overlapping compressors:
+
+- If using **`ecotokens`** inside a private genealogy vault (`data/routing-templates/ecotokens-private-vault.json`):
+  1. Keep `ecotokens router off` (prevents external Jev routing calls).
+  2. Register private vaults explicitly via `ecotokens router private add /path/to/genealogy-vault`.
+  3. Set `ai_summary_enabled: false` (unless pointing strictly at a local Ollama instance) and keep `abbreviations_enabled: false` so historical quotes, surnames, and scholarly citations remain verbatim.
+- If using **`rtk`** + offline **`headroom-ai`**, disable duplicate Bash output rewriting in other plugins so shell commands compress once cleanly.
 

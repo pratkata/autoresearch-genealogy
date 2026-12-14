@@ -1,0 +1,19 @@
+{
+  "$comment": "Secret-free .mcp.json example for running irish-census-mcp locally over NAI (1821-1926) censuses and IrishGenealogy.ie BMD records. Query deceased ancestors only and verify original scan images before raising GPS status.",
+  "mcpServers": {
+    "irish-census": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/path/to/irish-census-mcp",
+        "irish-census-mcp"
+      ]
+    }
+  },
+  "notes": [
+    "Deceased ancestors only: never query living or life_status=unknown individuals.",
+    "Always inspect get_scan_url / bmd_get_image_url images rather than trusting index summaries alone.",
+    "Format retrieved records with scripts/irish-census-to-citation.py (EE, CMOS, NEHGR, NGSQ 2025, TAG)."
+  ]
+}
