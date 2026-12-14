@@ -2,6 +2,11 @@
 type: transcription
 source_type: original | derivative | authored # Classify the actual record before use.
 citation: ""
+citation_key: ""
+citation_short: ""
+record_class: ""
+url: ""
+access_date: ""
 is_ai_draft: true
 human_verified: false
 contributed_by: ""

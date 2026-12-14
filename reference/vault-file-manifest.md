@@ -43,13 +43,20 @@ certainty: proven | probable | possible | disproven
 profile_status: complete | partial | stub
 ```
 
-Transcription and certificate notes should classify their container and AI verification status:
+Transcription, certificate, postcard, and dedicated `type: source-citation` notes should classify their container, verification status, and atomic citation metadata:
 
 ```yaml
 source_type: original | derivative | authored
+citation_key: ""
+citation_short: ""
+record_class: census | vital | church | probate | land | military | article | negative_search
+url: ""
+access_date: "" # YYYY-MM-DD
 is_ai_draft: true | false
 human_verified: false | true
 ```
+
+Format and audit notes across **Evidence Explained (4th ed.)**, **Chicago Manual of Style (18th ed.)**, **NEHGR**, **NGSQ (Rev. Dec 2025)**, and **TAG** using [`reference/journal-citation-styles.md`](journal-citation-styles.md) and `python3 scripts/format-citation.py`.
 
 Autonomous prompts must skip people with `life_status: living`, `life_status: unknown`, or `is_living: true` unless the task is explicitly limited to local, private vault cleanup. Do not export or share living-person details unless `consent_recorded: true`.
 

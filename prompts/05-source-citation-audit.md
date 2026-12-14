@@ -20,12 +20,13 @@ Verify that every person file in your vault cites at least two independent sourc
 - Do not count two entries from the same underlying source as independent (e.g., two Ancestry trees that copied the same data)
 - Do not add speculative sources. Only add sources that actually corroborate existing claims.
 - If no second source can be found, mark the person's `evidence_tier` as `speculative` and `profile_status` as `partial` or `stub`.
+- Never emit `ibid.`/`Ibid.` or 2-letter USPS state ZIP codes in citations; adhere to [`reference/journal-citation-styles.md`](../reference/journal-citation-styles.md) (EE 4th, CMOS 18th, NEHGR, NGSQ Rev. Dec 2025, TAG).
 
 **Iterations**: 8
 
 **Protocol**:
 
-1. **Inventory**: Read every `.md` file in `[VAULT_PATH]/` with `type: person` in the frontmatter. For each, count the number of independent sources listed.
+1. **Inventory**: Read every `.md` file in `[VAULT_PATH]/` with `type: person`, `type: transcription`, or `type: source-citation` in the frontmatter. For each person, count independent sources; for each source note, verify atomic keys (`citation_key`, `citation_short`, `record_class`, `url`, `access_date`) and run `python3 scripts/format-citation.py --file <note> --audit` to catch `ibid.`, USPS state codes, or style drift.
 
 2. **Categorize**:
    - 2+ sources: PASS (no action needed)
