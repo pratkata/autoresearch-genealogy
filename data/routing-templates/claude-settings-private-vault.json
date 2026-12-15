@@ -8,7 +8,8 @@
   "notes": [
     "Do not store API keys or tokens in this file.",
     "Run `measure.py keepwarm-decide set off` if token-optimizer is installed so idle Keep-Warm pings do not spend quota.",
-    "If rtk is installed for CLI compression, disable duplicate Bash output rewriting in token-optimizer.",
+    "Choose either rtk OR ecotokens for CLI compression; never stack both Bash hooks simultaneously.",
+    "If using ecotokens, run `ecotokens router off`, add the vault with `ecotokens router private add`, and keep abbreviations_enabled=false.",
     "Do not load claude-fable-5-system-prompt-clean inside Claude Code sessions; reserve universal/core.md for non-Claude OmniRoute models."
   ]
 }

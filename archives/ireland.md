@@ -1,7 +1,7 @@
 ---
 type: archive-guide
 title: "Ireland"
-last_verified: 2026-12-13
+last_verified: 2026-12-14
 access_checked: manual
 tags: [genealogy, archives]
 ---
@@ -25,6 +25,16 @@ Irish genealogical research is uniquely difficult. The 1922 Four Courts fire des
 - **Cost**: Free (`open`)
 - **Searchable**: Yes (by name, townland, county)
 - **AI accessibility**: AI-searchable. Both index and original images available.
+
+### Irish Census & BMD MCP Server (`irish-census-mcp`)
+- **URL**: https://github.com/pratkata/irish-census-mcp (secret-free client config template in `data/routing-templates/irish-census-mcp.json`)
+- **Coverage**: Unified local FastMCP 2 gateway querying NAI 1821–1851 surviving pre-Famine fragments (~497k rows), NAI 1901 & 1911 whole-island censuses (32 counties), NAI 1926 Free State census (26 counties), and `irishgenealogy.ie` civil & church BMDs.
+- **MCP Tools**: `resolve_place`, `search_people`, `get_household`, `get_person`, `find_relatives`, `get_scan_url`, `bmd_search`, `bmd_get_record`, `bmd_get_image_url`, `bmd_search_relatives`.
+- **GPS & Privacy Guardrails**:
+  - **Deceased ancestors only**: Never run MCP lookups on living or `life_status: unknown` individuals.
+  - **Verify original scans**: Treat index rows and `parent_household_candidates` heuristic scores as leads (`derivative`) until visually inspecting the Form A / Form B census scan (`get_scan_url`) or BMD register PDF (`bmd_get_image_url`).
+  - **Stable citation URLs & NAI terms**: Cite the permanent API endpoint returned by `get_scan_url` (never the temporary 30-minute redirected storage link). Respect NAI's Site Usage Policy (personal genealogical research only; never redistribute bulk scraped census transcripts in public repositories).
+  - **Journal formatting**: Convert MCP JSON records to EE 4th, CMOS 18th, NEHGR, NGSQ (Dec 2025), or TAG citations (keeping Irish placenames spelled out in full) with [`scripts/irish-census-to-citation.py`](../scripts/irish-census-to-citation.py).
 
 ### National Library of Ireland Catholic Parish Registers
 - **URL**: https://registers.nli.ie
@@ -119,7 +129,7 @@ In rural Ireland, people were often distinguished by their townland rather than 
 
 ## Search Strategy
 
-1. Start with the 1901 and 1911 census at http://www.census.nationalarchives.ie/ to locate your ancestor's townland
+1. Start with the 1901, 1911, and 1926 censuses at https://www.genealogy.nationalarchives.ie/ (or locally via `irish-census-mcp` for deceased ancestors) to locate your ancestor's townland and household, then verify the original Form A/B scan
 2. Search Griffith's Valuation for the same townland (1847 to 1864) to find the previous generation
 3. Identify the Catholic diocese for that townland, then search parish registers at https://registers.nli.ie/
 4. Check IrishGenealogy.ie for civil registration records (births, marriages, deaths from 1864+)
