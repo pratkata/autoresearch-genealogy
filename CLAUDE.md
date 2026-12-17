@@ -50,3 +50,8 @@ Each numbered prompt must include an `Inputs To Replace` section before `## Auto
 - Vault templates must have valid YAML frontmatter.
 - Run `scripts/validate-repo` before submitting.
 - Test prompts end-to-end when behavior changes.
+
+## Storage and check-first (for any vault)
+
+- A vault may keep source files (images, PDFs, uploads) in external storage such as a cloud drive, with the vault holding only notes and pointers (file id and title). Record the storage location in the vault's own CLAUDE.md.
+- Before any search or upload, check what already exists: the external storage first, then the vault (`Research_Log.md`, `Data_Inventory.md`, `Sources/`, `People/`). Search outside sites only when neither has the record, and log the check.
